@@ -1,0 +1,13 @@
+[project]
+name = "lightpanda"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "beautifulsoup4>=4.14.3",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.0.0",
+    "websockets>=12.0",
+]
